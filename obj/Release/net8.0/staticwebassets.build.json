@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6+Xt6bAedRUsCqaMr3zhCrln9LaUgh2PkHMfsbEpTQU=",
+  "Source": "TestDockerNet",
+  "BasePath": "_content/TestDockerNet",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

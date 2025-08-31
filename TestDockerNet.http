@@ -1,0 +1,43 @@
+### TestDockerNet API Examples
+
+### Obtener todos los datos de prueba
+GET {{baseUrl}}/api/testdata
+
+### Obtener un dato de prueba por ID
+GET {{baseUrl}}/api/testdata/1
+
+### Crear un nuevo dato de prueba
+POST {{baseUrl}}/api/testdata
+Content-Type: application/json
+
+{
+  "name": "Dato de Prueba 1",
+  "description": "Este es un dato de prueba para verificar la funcionalidad",
+  "value": 42.50
+}
+
+### Crear otro dato de prueba
+POST {{baseUrl}}/api/testdata
+Content-Type: application/json
+
+{
+  "name": "Dato de Prueba 2",
+  "description": "Segundo dato de prueba con diferentes valores",
+  "value": 100.00
+}
+
+### Actualizar un dato existente
+PUT {{baseUrl}}/api/testdata/1
+Content-Type: application/json
+
+{
+  "name": "Dato Actualizado",
+  "description": "Descripción actualizada del dato",
+  "value": 75.25
+}
+
+### Eliminar un dato (soft delete)
+DELETE {{baseUrl}}/api/testdata/2
+
+### Variables de entorno
+@baseUrl = http://localhost:8080
